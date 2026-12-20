@@ -1,18 +1,18 @@
-<h1 align="center">Shaquib Khan</h1>
-<p align="center"><strong>Building @ NeuroCoach · From Backend to AI</strong></p>
-<p align="center"><a href="https://www.linkedin.com/in/mohd-shaquib-khan-7bb795202/">LinkedIn</a> · <a href="https://github.com/shaquib4?tab=repositories">Repositories</a></p>
+![Shaquib Khan · From Backend to AI · Building @ NeuroCoach](./profile-banner.svg)
 
----
+I’m an Analyst Developer at FNZ. I build APIs and SQL-backed services and help keep them running in production. I’m applying that backend experience to AI workflows and working toward forward-deployed AI engineering.
 
-I’m an Analyst Developer at FNZ. I build APIs and SQL-backed services and help support them in production. Now I’m bringing that experience to AI workflows and working toward forward-deployed AI engineering.
+[LinkedIn](https://www.linkedin.com/in/mohd-shaquib-khan-7bb795202/) · [Browse repositories](https://github.com/shaquib4?tab=repositories)
 
-### Selected work
+### Tech I work with
 
-- **[Localze](https://github.com/shaquib4/Localzes)** · Kotlin Android storefront for discovering local shops and placing orders.
-- **[Portfolio](https://github.com/shaquib4/portfolio)** · Source code for my personal developer portfolio.
+![Python](https://img.shields.io/badge/Python-245478?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-904723?style=flat-square&logo=openjdk&logoColor=white) ![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-593E9B?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-8F3547?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2456A4?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-236179?style=flat-square&logo=react&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-6D429A?style=flat-square&logo=kotlin&logoColor=white)
 
-### What I’m exploring
+### Featured work
 
-How do you know an AI workflow actually helped? I’m interested in evaluating retrieval, making tool calls reliable, and tracing failures back to the step that caused them.
+- **[Localze](https://github.com/shaquib4/Localzes)** · A Kotlin Android storefront for discovering local shops and placing orders.
+- **[Developer portfolio](https://github.com/shaquib4/portfolio)** · Source for my personal portfolio site.
 
-**Tools I work with:** Python, Java, C#/.NET, SQL Server, TypeScript, and React.
+### From backend to AI
+
+I’m exploring how to tell whether retrieval actually helped answer a question, make tool calls reliable, and trace an AI workflow failure back to the step that caused it.
