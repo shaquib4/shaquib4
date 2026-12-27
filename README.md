@@ -15,8 +15,8 @@ I’m an Analyst Developer at FNZ. I build APIs and SQL-backed services and help
 
 ### Tools I built
 
-- [One Bug Desk](https://shaquib4.github.io/one-bug-desk/) — Turn reproduction steps from any software stack into a Markdown bug report.
-- [Job Cost Desk](https://shaquib4.github.io/job-cost-desk/) — Estimate the final cost of a construction job using unpaid bills and remaining work.
+- [One Bug Desk](https://github.com/shaquib4/shaquib4.github.io/tree/main/one-bug-desk) — Turn reproduction steps from any software stack into a Markdown bug report.
+- [Job Cost Desk](https://github.com/shaquib4/shaquib4.github.io/tree/main/job-cost-desk) — Estimate the final cost of a construction job using unpaid bills and remaining work.
 
 ### From backend to AI
 
