@@ -13,6 +13,11 @@ I’m an Analyst Developer at FNZ. I build APIs and SQL-backed services and help
 - **[Localze](https://github.com/shaquib4/Localzes)** · A Kotlin Android storefront for discovering local shops and placing orders.
 - **[Developer portfolio](https://github.com/shaquib4/portfolio)** · Source for my personal portfolio site.
 
+### Tools I built
+
+- [One Bug Desk](https://one-bug-desk.framedborage4096.chatgpt.site/#builder) — Turn Java or React reproduction steps into a Markdown bug report.
+- [Job Cost Desk](https://job-cost-desk.framedborage4096.chatgpt.site) — Estimate the final cost of a construction job using unpaid bills and remaining work.
+
 ### From backend to AI
 
 I’m exploring how to tell whether retrieval actually helped answer a question, make tool calls reliable, and trace an AI workflow failure back to the step that caused it.
